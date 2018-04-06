@@ -7,7 +7,7 @@ Eine Factory um aus der Datenbank geladene _Entities_ in _DomainObjects_ zu übe
 ## **getInstanceByID(int id)**
 Liefert das gewünschte Domänenobjekte anhand der Datenbank ID zurück. 
 
-### Sample
+### Sample 
 
 `
 public static GuestDomain getInstanceByID(int id){
@@ -33,6 +33,8 @@ public static GuestDomain getInstanceByID(int id){
         return guestDomain;
     }
 `
+
+
 
 ### Mapping von Collections
 
