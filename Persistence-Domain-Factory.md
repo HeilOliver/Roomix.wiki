@@ -9,7 +9,8 @@ Liefert das gewünschte Domänenobjekte anhand der Datenbank ID zurück.
 
 ### Sample
 
-`public static GuestDomain getInstanceByID(int id){
+`
+public static GuestDomain getInstanceByID(int id){
         /* Get contact Entity via Data Access Object */
         ContactDao contactDao = ContactDao.getInstance();
         ContactEntity contactEntity = null;
