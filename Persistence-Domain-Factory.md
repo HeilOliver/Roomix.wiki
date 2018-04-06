@@ -7,35 +7,6 @@ Eine Factory um aus der Datenbank geladene _Entities_ in _DomainObjects_ zu übe
 ## **getInstanceByID(int id)**
 Liefert das gewünschte Domänenobjekte anhand der Datenbank ID zurück. 
 
-### Sample 
-
-`
-public static GuestDomain getInstanceByID(int id){
-        /* Get contact Entity via Data Access Object */
-        ContactDao contactDao = ContactDao.getInstance();
-        ContactEntity contactEntity = null;
-        try {
-            contactEntity = contactDao.load(id);
-        } catch (PersistLoadException e) {
-            logger.info(e.getMessage());
-        }
-        /* Mapping from Entity to Domain Objects */
-        ModelMapper modelMapper = new ModelMapper();
-        GuestDomain guestDomain = null;
-        if (contactEntity != null) {
-           guestDomain = modelMapper.map(contactEntity, GuestDomain.class);
-           Collection<ContactNoteDomain> contactNoteDomains = mapCollection(contactEntity.getContactnotesByContactId(), ContactNoteDomain.class);
-           guestDomain.setContactNotes(contactNoteDomains);
-
-        } else {
-            logger.warn("Null Entity fetched from DAO.");
-        }
-        return guestDomain;
-    }
-`
-
-
-
 ### Mapping von Collections
 
 Wenn eine Entity über eine oder mehrere _ManyToOne_ Beziehung verfügt und man die zugehörigen darin vermerkten
