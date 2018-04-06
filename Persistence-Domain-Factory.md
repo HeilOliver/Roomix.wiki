@@ -18,7 +18,6 @@ public static GuestDomain getInstanceByID(int id){
         } catch (PersistLoadException e) {
             logger.info(e.getMessage());
         }
-
         /* Mapping from Entity to Domain Objects */
         ModelMapper modelMapper = new ModelMapper();
         GuestDomain guestDomain = null;
