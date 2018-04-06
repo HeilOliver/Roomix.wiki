@@ -9,8 +9,8 @@ Liefert das gewünschte Domänenobjekte anhand der Datenbank ID zurück.
 
 ### Sample
 
-`public static GuestDomain getInstanceByID(int id){
-
+`
+public static GuestDomain getInstanceByID(int id){
         /* Get contact Entity via Data Access Object */
         ContactDao contactDao = ContactDao.getInstance();
         ContactEntity contactEntity = null;
@@ -32,7 +32,8 @@ Liefert das gewünschte Domänenobjekte anhand der Datenbank ID zurück.
             logger.warn("Null Entity fetched from DAO.");
         }
         return guestDomain;
-    }`
+    }
+`
 
 ### Mapping von Collections
 
