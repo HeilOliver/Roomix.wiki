@@ -44,5 +44,5 @@ Dieser Methode übergibt das zuvor per _put_ festgelegte Mapping und führt so d
 Die Verwendung ist recht einfach und wohl im "Großen und Ganzen" besser verständlich ;) \
 GuestDomainBuilder stellt einen Domänenobjekt namens "GuestDomain" zur Verfügung das widerrum weiterere Domänenobjekte enthält, welche in der Datenbank einer ManyToOne Beziehung entsprechen. Diese ManyToOne Beziehungen sind auch in "Entity" zu finden. Diese Entites stellen lediglich Datenobjekte dar, welche Hibernate verwendet. Der GuestDomainBuilder übernimmt hierbei also das Mapping und hängt an die "GuetDomain" Dinge wie Personen, Vertragspartner, Kreditkarteninformationen usw. (eben alles was in der Datenbank an der Entity hängt). Das implizite Mapping heißt also: source: ContactEntity -> destination: GuestDomain.
 
-Hier geht's dann zum [Beispiel](https://github.com/HeilOliver/Roomix/blob/Gast_Domain-36/Codebase/Roomix/persist/src/main/java/at/fhv/roomix/persist/factory/GuestDomainBuilder.java)
+Hier geht's dann zum [Beispiel](https://github.com/HeilOliver/Roomix/blob/development/Codebase/Roomix/persist/src/main/java/at/fhv/roomix/persist/factory/GuestDomainBuilder.java)
 
