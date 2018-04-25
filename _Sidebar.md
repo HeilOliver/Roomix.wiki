@@ -1,8 +1,13 @@
 # User Manual
 ## Contacts
-  - Reservations
-  - Check-In
-  - Check-Out
+  - Find Contacts
+  - Create new Contacts
+  - Edit Contacts
+
+## Reservations
+  - Find reservations
+  - Create new reservations
+  - Edit a reservation
 
 ## User Accounts
   - Login
