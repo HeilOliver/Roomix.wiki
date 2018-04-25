@@ -4,14 +4,14 @@
 
    Creating new Contacts
 
-   Edit Contacts
+   Editing Contacts
 
 ## Reservations
-   Find reservations
+   Finding reservations
 
-   Create new reservations
+   Creating new reservations
 
-   Edit a reservation
+   Editing a reservation
 
 ## User Accounts
    Login
@@ -20,11 +20,11 @@
 
    User Permissions
 
-   Create user accounts
+   Creating user accounts
 
-   Change user accounts
+   Changing user accounts
 
-   Delete user accounts
+   Deleting user accounts
 
    Permission management 
 
