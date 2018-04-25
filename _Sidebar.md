@@ -2,7 +2,7 @@
 ## [Contacts](https://github.com/HeilOliver/Roomix/wiki/Contacts)
    [**Finding Contacts**](https://github.com/HeilOliver/Roomix/wiki/Finding-Contacts) 
 
-   Create new Contacts
+   Creating new Contacts
 
    Edit Contacts
 
