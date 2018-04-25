@@ -1,6 +1,6 @@
 User Manual
 * Contacts
- * Reservations
+ - Reservations
  * Check-In
  * Check-Out
 * User Accounts
