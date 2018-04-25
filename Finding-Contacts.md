@@ -7,3 +7,9 @@ This manual page explains how to find existing contacts for customers with diffe
 * You need to be part of a user group, that has access to Contacts. You can look this up in the following section: [How to check user permissions](https://github.com/HeilOliver/Roomix/wiki/User-permissions)
 
 ## Finding Contacts by the first or lastname
+
+1. Choose the menu point "Contacts" in the sidebar
+![](http://prntscr.com/j9ulwe)
+2. Enable the search mask by a single click into the text field (marked with red color in the figure below)
+![](http://prntscr.com/j9umau)
+3. Start typing your search term, like the firstname, lastname, company name, city, country or e-mail address
