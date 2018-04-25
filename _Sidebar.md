@@ -1,20 +1,20 @@
 # User Manual
 ## Contacts
    [**Find Contacts**](https://github.com/HeilOliver/Roomix/wiki/Find-Contacts)
-  - Create new Contacts
-  - Edit Contacts
+   Create new Contacts
+   Edit Contacts
 
 ## Reservations
-  - Find reservations
-  - Create new reservations
-  - Edit a reservation
+   Find reservations
+   Create new reservations
+   Edit a reservation
 
 ## User Accounts
-  - Login
-  - Logout
-  - Create user accounts
-  - Change user accounts
-  - Delete user accounts
-  - Permission management 
+   Login
+   Logout
+   Create user accounts
+   Change user accounts
+   Delete user accounts
+   Permission management 
 
 # Interfaces
