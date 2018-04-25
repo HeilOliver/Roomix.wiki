@@ -1,6 +1,6 @@
 # User Manual
 ## Contacts
-   [**Finding Contacts**](https://github.com/HeilOliver/Roomix/wiki/Find-Contacts) 
+   [**Finding Contacts**](https://github.com/HeilOliver/Roomix/wiki/Finding-Contacts) 
 
    Create new Contacts
 
