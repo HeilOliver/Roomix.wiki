@@ -1,7 +1,9 @@
 # User Manual
 ## Contacts
-   [**Find Contacts**](https://github.com/HeilOliver/Roomix/wiki/Find-Contacts)
+   [**Find Contacts**](https://github.com/HeilOliver/Roomix/wiki/Find-Contacts) 
+
    Create new Contacts
+
    Edit Contacts
 
 ## Reservations
