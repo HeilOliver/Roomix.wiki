@@ -1,4 +1,4 @@
-# Finding contacts
+
 ## Overview
 This manual page explains how to find existing contacts for customers with different search terms.
 
