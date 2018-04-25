@@ -9,6 +9,7 @@ This manual page explains how to find existing contacts for customers with diffe
 ## Finding Contacts by the first or lastname
 
 1. Choose the menu point "Contacts" in the sidebar
+
 ![](https://i.imgur.com/GL1u3gx.png)
 2. Enable the search mask by a single click into the text field (marked with red color in the figure below)
 ![](http://prntscr.com/j9umau)
