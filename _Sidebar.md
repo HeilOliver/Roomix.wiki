@@ -18,6 +18,8 @@
 
    Logout
 
+   User Permissions
+
    Create user accounts
 
    Change user accounts
