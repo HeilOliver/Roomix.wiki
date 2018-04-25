@@ -1,10 +1,10 @@
 # User Manual
-Contacts
+## Contacts
   - Reservations
   - Check-In
   - Check-Out
 
-User Accounts
+## User Accounts
   - Login
   - Logout
   - Create user accounts
