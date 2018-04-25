@@ -1,4 +1,4 @@
-#User Manual
+# User Manual
 Contacts
   - Reservations
   - Check-In
